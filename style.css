@@ -1,0 +1,23 @@
+.container{
+    width: 500px;
+    height: 500px;
+    border: 10px solid black;
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto auto ;
+    gap: 10px;
+}
+
+
+.item1{
+    background-color: red;
+}
+.item2 {
+    background-color: blue;
+}
+.item3 {
+    background-color: violet
+}
+.item4 {
+    background-color: green;
+}
